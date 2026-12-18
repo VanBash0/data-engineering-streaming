@@ -1,0 +1,21 @@
+{
+  "sent": 150,
+  "stored": 150,
+  "distinct": 150,
+  "missing": [],
+  "extra": [],
+  "duplicates": {},
+  "grade_counts": {
+    "middle": 28,
+    "senior": 24,
+    "unknown": 59,
+    "lead": 27,
+    "junior": 12
+  },
+  "format_counts": {
+    "удалённо": 71,
+    "офис": 31,
+    "не указано": 22,
+    "гибрид": 26
+  }
+}

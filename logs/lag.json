@@ -1,0 +1,22 @@
+[
+  {
+    "label": "во время обработки",
+    "at": "2026-12-18T17:20:22.773+00:00",
+    "output": "\nGROUP            TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                              HOST            CLIENT-ID\nvacancy-decision vacancies       0          5               150             145             kafka-python-2.2.15-41fed5c4-9221-46c2-9205-2f440665b8bf /172.25.0.1     kafka-python-2.2.15\n"
+  },
+  {
+    "label": "после остановки",
+    "at": "2026-12-18T17:21:48.424+00:00",
+    "output": "\nGROUP            TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                              HOST            CLIENT-ID\nvacancy-decision vacancies       0          75              150             75              kafka-python-2.2.15-41fed5c4-9221-46c2-9205-2f440665b8bf /172.25.0.1     kafka-python-2.2.15\n"
+  },
+  {
+    "label": "после возобновления",
+    "at": "2026-12-18T17:23:59.876+00:00",
+    "output": "\nGROUP            TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                              HOST            CLIENT-ID\nvacancy-decision vacancies       0          81              150             69              kafka-python-2.2.15-e4cc2130-c657-487d-8789-0043d55d233b /172.25.0.1     kafka-python-2.2.15\n"
+  },
+  {
+    "label": "после обработки",
+    "at": "2026-12-18T17:25:24.673+00:00",
+    "output": "\nGROUP            TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                              HOST            CLIENT-ID\nvacancy-decision vacancies       0          150             150             0               kafka-python-2.2.15-e4cc2130-c657-487d-8789-0043d55d233b /172.25.0.1     kafka-python-2.2.15\n"
+  }
+]

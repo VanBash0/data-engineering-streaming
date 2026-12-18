@@ -1,0 +1,35 @@
+{
+  "started_at": "2026-12-18T17:20:11.495+00:00",
+  "stopped_at": "2026-12-18T17:21:46.924+00:00",
+  "restarted_at": "2026-12-18T17:23:48.426+00:00",
+  "finished_at": "2026-12-18T17:25:23.060+00:00",
+  "processed_before_stop": 75,
+  "processed_after_restart": 75,
+  "pause_per_vacancy_seconds": 1.2,
+  "interruption_seconds": 121.5,
+  "active_seconds": 190.063,
+  "wall_seconds": 311.563,
+  "vacancies_per_minute": 47.35,
+  "wall_vacancies_per_minute": 28.89,
+  "integrity": {
+    "sent": 150,
+    "stored": 150,
+    "distinct": 150,
+    "missing": [],
+    "extra": [],
+    "duplicates": {},
+    "grade_counts": {
+      "middle": 28,
+      "senior": 24,
+      "unknown": 59,
+      "lead": 27,
+      "junior": 12
+    },
+    "format_counts": {
+      "удалённо": 71,
+      "офис": 31,
+      "не указано": 22,
+      "гибрид": 26
+    }
+  }
+}
